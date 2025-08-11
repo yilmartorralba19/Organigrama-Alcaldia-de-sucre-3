@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organigrama Administración Municipal de Sucre - Santander</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #f4f4f4;
+    }
+    h1 {
+        color: #0b3d91;
+    }
+    .org-chart {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .level {
+        display: flex;
+        justify-content: center;
+        margin: 20px 0;
+    }
+    .box {
+        background-color: #fff;
+        border: 2px solid #0b3d91;
+        border-radius: 10px;
+        padding: 15px;
+        margin: 10px;
+        min-width: 200px;
+        box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+        cursor: pointer;
+        transition: transform 0.2s ease;
+    }
+    .box:hover {
+        transform: scale(1.05);
+        background-color: #eaf2ff;
+    }
+    .hidden {
+        display: none;
+    }
+    .funciones {
+        margin-top: 10px;
+        font-size: 0.9em;
+        color: #333;
+    }
+    a {
+        color: #0b3d91;
+        text-decoration: none;
+    }
+</style>
+<script>
+    function toggleFunciones(id) {
+        var element = document.getElementById(id);
+        element.classList.toggle("hidden");
+    }
+</script>
+</head>
+<body>
+
+<h1>Organigrama - Administración Municipal de Sucre, Santander</h1>
+
+<div class="org-chart">
+    <!-- Alcaldesa -->
+    <div class="level">
+        <div class="box" onclick="toggleFunciones('func1')">
+            <strong>Alcaldesa</strong><br>
+            Nelcy Téllez Marín<br>
+            📧 <a href="mailto:nelcytellezmarin@gmail.com">nelcytellezmarin@gmail.com</a>
+            <div id="func1" class="funciones hidden">
+                Dirige y coordina la administración municipal, establece políticas y representa al municipio.
+            </div>
+        </div>
+    </div>
+
+    <!-- Secretarías -->
+    <div class="level">
+        <div class="box" onclick="toggleFunciones('func2')">
+            <strong>Secretaría de Gobierno</strong><br>
+            Henrry Julián Parra<br>
+            📧 <a href="mailto:gobierno@sucre-santander.gov.co">gobierno@sucre-santander.gov.co</a>
+            <div id="func2" class="funciones hidden">
+                Coordina asuntos de orden público, convivencia ciudadana y control interno.
+            </div>
+        </div>
+
+        <div class="box" onclick="toggleFunciones('func3')">
+            <strong>Secretaría de Planeación</strong><br>
+            Fredy Alexander Franco<br>
+            📧 <a href="mailto:planeacion@sucre-santander.gov.co">planeacion@sucre-santander.gov.co</a>
+            <div id="func3" class="funciones hidden">
+                Planifica el desarrollo urbano y rural, gestiona proyectos e inversión pública.
+            </div>
+        </div>
+
+        <div class="box" onclick="toggleFunciones('func4')">
+            <strong>Secretaría de Salud</strong><br>
+            María Angélica Rojas<br>
+            📧 <a href="mailto:salud@sucre-santander.gov.co">salud@sucre-santander.gov.co</a>
+            <div id="func4" class="funciones hidden">
+                Garantiza la prestación de servicios de salud, campañas de prevención y vigilancia sanitaria.
+            </div>
+        </div>
+
+        <div class="box" onclick="toggleFunciones('func5')">
+            <strong>Secretaría de Desarrollo Social</strong><br>
+            Wilmer Andrés Ruiz<br>
+            📧 <a href="mailto:desarrllo@sucre-santander.gov.co">desarrllo@sucre-santander.gov.co</a>
+            <div id="func5" class="funciones hidden">
+                Diseña y ejecuta programas sociales en educación, cultura, deporte y bienestar comunitario.
+            </div>
+        </div>
+
+        <div class="box" onclick="toggleFunciones('func6')">
+            <strong>Tesorería</strong><br>
+            Tatiana González Escamilla<br>
+            📧 <a href="mailto:tesoreria@sucre-santander.gov.co">tesoreria@sucre-santander.gov.co</a>
+            <div id="func6" class="funciones hidden">
+                Administra los recursos financieros, recaudo de impuestos y pagos municipales.
+            </div>
+        </div>
+    </div>
+
+    <!-- Dependencias internas -->
+    <div class="level">
+        <div class="box" onclick="toggleFunciones('func7')">
+            <strong>Personería Municipal</strong><br>
+            Herison Gustavi Burgos
+            <div id="func7" class="funciones hidden">
+                Defiende los derechos ciudadanos y vigila la gestión pública.
+            </div>
+        </div>
+
+        <div class="box" onclick="toggleFunciones('func8')">
+            <strong>Comisaría de Familia</strong><br>
+            Marcela Vargas
+            <div id="func8" class="funciones hidden">
+                Atiende casos de violencia intrafamiliar y protección de menores.
+            </div>
+        </div>
+
+        <div class="box" onclick="toggleFunciones('func9')">
+            <strong>Inspección de Policía</strong><br>
+            Alberto Peña
+            <div id="func9" class="funciones hidden">
+                Hace cumplir las normas de policía, convivencia y control urbano.
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
